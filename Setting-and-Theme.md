@@ -1,4 +1,4 @@
-# Overview and Theme
+# Setting and Theme
 
 > _Within the grounds of a once-great castle, an excavation unearthed an ancient object said to corrupt the minds of men. As those that discovered the relic fought amongst themselves, the fortress fell into ruin. Now, with crumbling towers and sunken tunnels, the castle plays host to a new group of warriors that will once again fall victim to the chaos that the dark artifact manifests around itself._
 
