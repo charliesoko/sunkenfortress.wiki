@@ -15,7 +15,7 @@ Here you'll find some initial layout images for this map. Everything is subject 
 ### First Floor
 <details>
 <summary>The first floor, including the courtyard and entrance to the excavation site.</summary>
-![](https://imgur.com/6QaQ1xz)
+
 </details>
 
 ### Underground Level
