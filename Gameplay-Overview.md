@@ -1,0 +1,5 @@
+# Gameplay Overview
+
+With this level I’m focused on making use of both indoor and outdoor spaces of varying verticality to keep players constantly on the move and watching their backs. Some pathways will be one-way options as players may be able to go down, but not up, creating a sort of risk/reward scenario when it comes to choosing their route. Since the majority of the level will force players to move from the top floors to the lower, ideally players will keep moving and be forced into encounters with each other.
+
+The level does feature many areas that will provide multiple exits and entrances to try to discourage camping. I expect much of the combat encounters to take place within the courtyard/excavation site (the largest single area of the map) as well as the larger rooms within the towers. Ideally, players will have many options for moving between areas, allowing them to make use of the whole map.
