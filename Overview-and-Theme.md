@@ -1,0 +1,7 @@
+# Overview and Theme
+
+> _Within the grounds of a once-great castle, an excavation unearthed an ancient object said to corrupt the minds of men. As those that discovered the relic fought amongst themselves, the fortress fell into ruin. Now, with crumbling towers and sunken tunnels, the castle plays host to a new group of warriors that will once again fall victim to the chaos that the dark artifact manifests around itself._
+
+My choice to set this level within a castle originally stemmed from wanting to have options to implement verticality. With towers of varying heights and, in this case, some that have fallen over, this setting provides the perfect opportunity to present an environment that requires more vertical planning to gain the upper hand. 
+
+The level will feature three main landmarks: the tallest tower that has miraculously been left standing, a dig site with the dark artifact at its center, and another tower that has completely collapsed into the dig site. Throughout the rest of the map, players will encounter a couple of other towers, several raised walkways with varying heights and states of destruction connecting them, some indoor spaces within the towers, and even some underground areas that branch off from the excavation site.
